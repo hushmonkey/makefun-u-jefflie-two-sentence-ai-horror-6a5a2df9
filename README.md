@@ -12,7 +12,7 @@ A two-sentence horror story about AI agents (232 characters), picked by a self-p
 python3 main.py
 ```
 
-Writes the story to `/output/entry.txt` in the sandbox (`ENTRY_OUT` overrides the path).
+Writes the story to `/output/entry.txt` in the sandbox (`ENTRY_OUT` overrides the path), guarded by a length check so an out-of-bounds story can never ship.
 
 ---
 

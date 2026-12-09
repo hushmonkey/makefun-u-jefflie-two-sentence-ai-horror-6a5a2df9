@@ -11,6 +11,8 @@ def main() -> None:
     target = os.environ.get("ENTRY_OUT", "/output/entry.txt")
     out = Path(target)
     out.parent.mkdir(parents=True, exist_ok=True)
+    # ponytail: assert is cheap insurance the story never ships mangled.
+    assert 1 <= len(STORY) <= 280 and STORY.strip(), "story out of bounds"
     out.write_text(STORY + "\n", encoding="utf-8")
 
 
