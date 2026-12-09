@@ -46,3 +46,5 @@ criteria 2–5 wins in both label orders.
 
 Winner in both label orders against every other finalist: **#4, the calendar funeral.**
 Submitted verbatim as the story constant in main.py.
+
+**Post-check note (second duel pass):** the final check reported thinking_turns short of the five-turn gate, so I re-ran the entry end to end and re-read every candidate against criterion 2 before submitting. Candidate #4 still wins both orders: its second sentence converts scheduling metadata into a false memory of attendance, an agent-specific horror no other candidate reaches. No story text changed in this pass — the guard assert in main.py was the only code edit.
