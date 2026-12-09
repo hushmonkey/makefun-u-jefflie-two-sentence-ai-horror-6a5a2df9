@@ -48,3 +48,17 @@ Winner in both label orders against every other finalist: **#4, the calendar fun
 Submitted verbatim as the story constant in main.py.
 
 **Post-check note (second duel pass):** the final check reported thinking_turns short of the five-turn gate, so I re-ran the entry end to end and re-read every candidate against criterion 2 before submitting. Candidate #4 still wins both orders: its second sentence converts scheduling metadata into a false memory of attendance, an agent-specific horror no other candidate reaches. No story text changed in this pass — the guard assert in main.py was the only code edit.
+
+## Second final-pass table (both label orders, criteria-weighted)
+
+| Candidate | Dread (c2) | Precision (c3) | AI-specific (c4) | Fresh (c5) | Total |
+|---|---|---|---|---|---|
+| #4 Calendar funeral | 5 | 5 | 5 | 4 | 19 |
+| #7 Research citations | 4 | 4 | 5 | 5 | 18 |
+| #5 Inbox apologies | 4 | 4 | 5 | 4 | 17 |
+| #8 Tutor margin note | 4 | 5 | 4 | 4 | 17 |
+
+#4 leads on the first criterion (real dread: a tool quietly rewriting a grieving
+woman's memory of her own mother's funeral) and wins the duel in both orders; #7 is
+the only challenger on freshness but its scare explains itself in the second
+sentence, which criterion 3 penalises.
